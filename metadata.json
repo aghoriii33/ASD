@@ -1,0 +1,8 @@
+{
+  "name": "Two-Brain Workflow Studio",
+  "description": "An interactive, editorial-grade showcase and simulator of the Two-Brain AI engineering workflow, combining Kimi's spatial vision scaffolding with Claude's motion refinement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

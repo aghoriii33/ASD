@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom scrollbar for premium feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Custom utility for outline stroke */
+.text-stroke-white {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.45);
+}
+.text-stroke-emerald {
+  -webkit-text-stroke: 1px rgba(52, 211, 153, 0.45);
+}
+.text-stroke-blue {
+  -webkit-text-stroke: 1px rgba(59, 130, 246, 0.45);
+}
+
+/* Base resets */
+body {
+  background-color: #050505;
+  color: #F5F5F5;
+  overflow-x: hidden;
+}
+
+/* High-end editorial design elements */
+.editorial-cols {
+  column-count: 1;
+  column-gap: 2.5rem;
+  column-rule: 1px dashed rgba(255, 255, 255, 0.15);
+}
+
+@media (min-width: 768px) {
+  .editorial-cols {
+    column-count: 2;
+  }
+}
+
+.editorial-dropcap::first-letter {
+  float: left;
+  font-family: var(--font-serif);
+  font-size: 3.5rem;
+  line-height: 0.85;
+  margin-top: 4px;
+  margin-right: 12px;
+  margin-left: 2px;
+  color: #34d399; /* emerald-400 */
+  font-weight: 700;
+  text-shadow: 0 0 20px rgba(52, 211, 153, 0.35);
+  text-transform: uppercase;
+}
+
+.editorial-paragraph {
+  font-family: var(--font-sans);
+  font-weight: 300;
+  line-height: 1.7;
+  letter-spacing: 0.03em;
+  color: rgba(245, 245, 245, 0.75);
+}
